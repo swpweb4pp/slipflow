@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>SlipFlow</title>
+  <meta name="description" content="SlipFlow — pencatatan keuangan banyak badan usaha dari nota: dashboard, laporan, arsip & tutup periode.">
+  <meta name="theme-color" content="#0F5C4C">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="SlipFlow">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" href="./icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./icons/icon-192.png">
+  <link rel="preload" href="./fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="./fonts/plus-jakarta-sans-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./css/app.css?v=1.0.0">
+  <script src="./js/config.js?v=1.0.0"></script>
+  <script defer src="./js/ikon.js?v=1.0.0"></script>
+  <script defer src="./js/inti.js?v=1.0.0"></script>
+  <script defer src="./js/grafik.js?v=1.0.0"></script>
+  <script defer src="./js/ekspor.js?v=1.0.0"></script>
+  <script defer src="./js/hal-dashboard.js?v=1.0.0"></script>
+  <script defer src="./js/hal-transaksi.js?v=1.0.0"></script>
+  <script defer src="./js/hal-tagihan.js?v=1.0.0"></script>
+  <script defer src="./js/hal-master.js?v=1.0.0"></script>
+  <script defer src="./js/hal-laporan.js?v=1.0.0"></script>
+  <script defer src="./js/hal-pengaturan.js?v=1.0.0"></script>
+</head>
+<body class="mode-layar">
+  <div id="bilah-muat" aria-hidden="true"></div>
+  <div id="demo-pita" hidden>MODE DEMO</div>
+  <main id="layar" aria-live="polite">
+    <div class="layar-kartu"><div class="layar-muat"><i class="putar besar"></i><p>Memuat SlipFlow…</p></div></div>
+  </main>
+  <div id="shell">
+    <header class="topbar">
+      <button id="btn-menu" class="btn-ikon" aria-label="Buka menu"></button>
+      <div class="merek"><span class="logo-slot"></span><span>SlipFlow</span></div>
+      <button id="avatar-hp" aria-label="Profil"></button>
+    </header>
+    <aside class="sidebar" aria-label="Navigasi utama">
+      <div class="merek"><span class="logo-slot"></span><span id="app-nama">SlipFlow</span></div>
+      <nav id="nav"></nav>
+      <div class="sidebar-bawah">
+        <button id="btn-pasang" class="nav-bawah" hidden></button>
+        <div id="profil"></div>
+        <button id="btn-keluar" class="nav-bawah"></button>
+      </div>
+    </aside>
+    <div id="lapis-laci"></div>
+    <section id="konten"><div id="isi"></div></section>
+  </div>
+  <div id="toast" aria-live="polite"></div>
+  <div id="luring" hidden>Tidak terhubung ke server</div>
+  <noscript><p style="padding:24px;text-align:center">SlipFlow membutuhkan JavaScript.</p></noscript>
+</body>
+</html>

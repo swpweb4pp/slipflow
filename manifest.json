@@ -1,0 +1,23 @@
+{
+  "name": "SlipFlow — Keuangan Multi Badan Usaha",
+  "short_name": "SlipFlow",
+  "description": "Catat nota & transaksi banyak badan usaha, dashboard, laporan, arsip.",
+  "lang": "id",
+  "start_url": "./index.html#/dashboard",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#FAF8F1",
+  "theme_color": "#0F5C4C",
+  "categories": ["finance", "business", "productivity"],
+  "icons": [
+    { "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "./icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "./icons/icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ],
+  "shortcuts": [
+    { "name": "Catat Transaksi", "url": "./index.html#/transaksi", "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Tagihan", "url": "./index.html#/tagihan", "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192" }] }
+  ]
+}
